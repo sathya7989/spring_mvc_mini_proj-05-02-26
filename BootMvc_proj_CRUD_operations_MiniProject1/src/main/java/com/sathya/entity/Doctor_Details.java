@@ -31,7 +31,7 @@ public class Doctor_Details implements Serializable
 	@Column(length=30)
 	private String doc_name;
 	@Column(length=30)
-	private String doc_age;
+	private String doc_addrs;
 	@Column(length=30)
 	private String doc_specialization;
 	@Column(length=30)

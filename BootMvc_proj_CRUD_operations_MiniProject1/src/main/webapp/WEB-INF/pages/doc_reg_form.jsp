@@ -11,10 +11,10 @@
 			<th>Odiyamma Bunty</th>
 		</tr>
 
-		<tr>
+		<!-- <tr>
 			<td>ID</td>
 			<td><input type="text" name="doc_id"></td>
-		</tr>
+		</tr> -->
 
 		<tr>
 			<td>name</td>
@@ -32,12 +32,18 @@
 		</tr>
 
 		<tr>
-			<td>name</td>
+			<td>salary</td>
 			<td><input type="text" name="doc_sal"></td>
 
 		</tr>
+		<tr>
 		<td><input type="submit" value="enter"></td>
 		<td><input type="reset" name="cancle"></td>
+		</tr>
+<!-- #User clicks ENTER
+#→ Form data collected
+#→ HTTP POST request sent
+#→ Controller @PostMapping method called -->
 
 	</table>
 
